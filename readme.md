@@ -138,6 +138,8 @@ O jogo foi exportado em formato standalone para Windows.
 3. Publicação em nuvem
 4. Distribuição do executável
 
+itch.io: https://ileonrd.itch.io/dome
+
 ---
 
 # Estrutura do Projeto
